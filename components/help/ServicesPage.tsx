@@ -2,6 +2,7 @@ import React from "react";
 import Reveal from "../motion/Reveal";
 import Image from "next/image";
 import Link from "next/link";
+import CbpCorrectiveCare from "./CbpCorrectiveCare";
 
 const servicesData = [
   {
@@ -76,7 +77,8 @@ const ServicesPage = () => {
         <div>
           <div className="grid grid-cols-1 py-12">
             {servicesData.map((service, index) => (
-              <Reveal key={service.id} y={30} opacityFrom={0}>
+              <React.Fragment key={service.id}>
+              <Reveal y={30} opacityFrom={0}>
                 <div
                   key={service.id}
                   id={service.slug}
@@ -123,6 +125,8 @@ const ServicesPage = () => {
                   </div>
                 </div>
               </Reveal>
+              {service.slug === "spinal-decompression" && <CbpCorrectiveCare />}
+              </React.Fragment>
             ))}
           </div>
         </div>
