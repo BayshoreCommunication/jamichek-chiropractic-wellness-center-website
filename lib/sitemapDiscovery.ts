@@ -23,6 +23,7 @@ const FALLBACK_APP_ROUTES = [
   "",
   "/contact",
   "/help",
+  "/payment-plans",
   "/services",
   "/team",
   "/the-wellness-journal",

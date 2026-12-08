@@ -33,6 +33,7 @@ const Navbar: React.FC = () => {
       label: "Weight Loss Services",
     },
     { href: "/team", label: "Meet The Team" },
+    { href: "/payment-plans", label: "Payment Plans" },
     { href: "/the-wellness-journal", label: "The Wellness Journal" },
   ];
 

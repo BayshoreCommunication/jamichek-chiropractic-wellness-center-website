@@ -88,6 +88,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/payment-plans" className="hover:text-primary">
+                  Payment Plans
+                </a>
+              </li>
+              <li>
                 <a href="/the-wellness-journal" className="hover:text-primary">
                   The Wellness Journal
                 </a>
