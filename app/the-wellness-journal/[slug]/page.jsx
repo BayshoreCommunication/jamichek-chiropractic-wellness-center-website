@@ -60,6 +60,9 @@ import SimpleDailyHabitsThatCanHelpYouMaintainBetterMobility, {
 import WhyDoesYourBackHurtMoreAtTheEndOfTheWorkday, {
   whyDoesYourBackHurtMoreAtTheEndOfTheWorkdayBlog,
 } from "@/components/static-blogs/blogs/why-does-your-back-hurt-more-at-the-end-of-the-workday";
+import HowWhiplashSymptomsCanChangeInTheDaysAfterAnAccident, {
+  howWhiplashSymptomsCanChangeInTheDaysAfterAnAccidentBlog,
+} from "@/components/static-blogs/blogs/how-whiplash-symptoms-can-change-in-the-days-after-an-accident";
 
 
 
@@ -112,6 +115,7 @@ function truncateText(text, wordLimit) {
 
 export async function generateMetadata({ params }) {
   const staticBlog = [
+    howWhiplashSymptomsCanChangeInTheDaysAfterAnAccidentBlog,
     whyDoesYourBackHurtMoreAtTheEndOfTheWorkdayBlog,
     simpleDailyHabitsThatCanHelpYouMaintainBetterMobilityBlog,
     whatIsSpinalDecompressionAndWhoMayBenefitFromItBlog,
@@ -196,6 +200,7 @@ export async function generateMetadata({ params }) {
 const page = async ({ params }) => {
   const blogPostData = await GetAllPostData();
   const recentBlogs = [
+    howWhiplashSymptomsCanChangeInTheDaysAfterAnAccidentBlog,
     whyDoesYourBackHurtMoreAtTheEndOfTheWorkdayBlog,
     simpleDailyHabitsThatCanHelpYouMaintainBetterMobilityBlog,
     whatIsSpinalDecompressionAndWhoMayBenefitFromItBlog,
@@ -217,6 +222,8 @@ const page = async ({ params }) => {
     ...(blogPostData?.data || []),
   ].filter((blog) => blog?.published !== false);
   const staticBlogComponents = {
+    [howWhiplashSymptomsCanChangeInTheDaysAfterAnAccidentBlog.slug]:
+      HowWhiplashSymptomsCanChangeInTheDaysAfterAnAccident,
     [whyDoesYourBackHurtMoreAtTheEndOfTheWorkdayBlog.slug]:
       WhyDoesYourBackHurtMoreAtTheEndOfTheWorkday,
     [simpleDailyHabitsThatCanHelpYouMaintainBetterMobilityBlog.slug]:

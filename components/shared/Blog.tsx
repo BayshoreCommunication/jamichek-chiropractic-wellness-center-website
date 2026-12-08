@@ -135,27 +135,29 @@ export default function Blogs({ blogPost }: BlogsProps) {
             const description = blog.shortDescription || blog.body;
 
             return (
-              <SwiperSlide key={blog.slug || index}>
+              <SwiperSlide key={blog.slug || index} className="!h-auto">
                 <Link
                   href={`/the-wellness-journal/${blog.slug}`}
                   className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-200 flex flex-col h-full hover:shadow-lg transition-shadow"
                 >
                   <div className="w-full p-4 lg:p-6">
-                    <Image
-                      src={
-                        blog.image ||
-                        blog?.featuredImage?.image?.url ||
-                        "/placeholder.png"
-                      }
-                      alt={
-                        blog.altText ||
-                        blog.featuredImage?.altText ||
-                        blog.title
-                      }
-                      width={1000}
-                      height={667}
-                      className="object-cover rounded-xl w-full h-48"
-                    />
+                    <div className="relative w-full aspect-[1755/896] overflow-hidden rounded-xl bg-[#f5f6f2]">
+                      <Image
+                        src={
+                          blog.image ||
+                          blog?.featuredImage?.image?.url ||
+                          "/placeholder.png"
+                        }
+                        alt={
+                          blog.altText ||
+                          blog.featuredImage?.altText ||
+                          blog.title
+                        }
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-contain"
+                      />
+                    </div>
                   </div>
 
                   <div className="p-4 lg:p-6 pt-0 flex flex-col flex-1 justify-between">
