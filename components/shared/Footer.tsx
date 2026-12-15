@@ -109,6 +109,16 @@ export default function Footer() {
                   Contact
                 </Link>
               </li>
+              <li>
+                <Link href="/privacy-policy" className="hover:text-primary">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms-and-conditions" className="hover:text-primary">
+                  Terms &amp; Conditions
+                </Link>
+              </li>
               {/* <li>
                 <Link href="#" className="hover:text-primary">
                   Disclaimers

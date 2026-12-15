@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Link from "next/link";
 import { FaMapMarkerAlt, FaEnvelope, FaPhone } from "react-icons/fa";
 import Swal from "sweetalert2";
 import { sendForm } from "emailjs-com";
@@ -10,6 +11,9 @@ export default function ContactForm() {
   const formRef = useRef<HTMLFormElement>(null);
   const [loading, setLoading] = useState(false);
   const [formErrors, setFormErrors] = useState<Record<string, string>>({});
+  // SMS consent (A2P 10DLC): both optional, unchecked by default, never required to submit
+  const [smsMarketing, setSmsMarketing] = useState(false);
+  const [smsNonMarketing, setSmsNonMarketing] = useState(false);
 
   // ================= Validation =================
   const validate = (form: HTMLFormElement) => {
@@ -73,6 +77,8 @@ export default function ContactForm() {
         });
         form.reset();
         setFormErrors({});
+        setSmsMarketing(false);
+        setSmsNonMarketing(false);
       })
       .catch((err) => {
         console.error("EmailJS Error:", err);
@@ -222,6 +228,52 @@ export default function ContactForm() {
           {formErrors.message && <span className="text-red-500 text-sm">{formErrors.message}</span>}
         </div>
 
+        {/* SMS Consent (optional) */}
+        <div className="space-y-3">
+          <input
+            type="hidden"
+            name="sms_non_marketing_consent"
+            value={smsNonMarketing ? "Yes" : "No"}
+          />
+          <input
+            type="hidden"
+            name="sms_marketing_consent"
+            value={smsMarketing ? "Yes" : "No"}
+          />
+
+          <label className="flex items-start gap-3 text-sm text-gray-600 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={smsNonMarketing}
+              onChange={(e) => setSmsNonMarketing(e.target.checked)}
+              className="mt-1 h-4 w-4 shrink-0 accent-primary"
+            />
+            <span>
+              I consent to receive non-marketing text messages from Jachimek
+              Chiropractic &amp; Wellness Center about appointment reminders,
+              scheduling updates, and responses to my inquiries. Message
+              frequency may vary. Message &amp; data rates may apply. Text HELP
+              for assistance, reply STOP to opt out.
+            </span>
+          </label>
+
+          <label className="flex items-start gap-3 text-sm text-gray-600 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={smsMarketing}
+              onChange={(e) => setSmsMarketing(e.target.checked)}
+              className="mt-1 h-4 w-4 shrink-0 accent-primary"
+            />
+            <span>
+              I consent to receive marketing text messages, about special
+              offers, discounts, and service updates, from Jachimek
+              Chiropractic &amp; Wellness Center at the phone number provided.
+              Message frequency may vary. Message &amp; data rates may apply.
+              Text HELP for assistance, reply STOP to opt out.
+            </span>
+          </label>
+        </div>
+
         <div className="flex justify-start">
           <button
             type="submit"
@@ -233,6 +285,20 @@ export default function ContactForm() {
             {loading ? "Sending..." : "Send Message"}
           </button>
         </div>
+
+        {/* Form footer: legal links (required for A2P) */}
+        <p className="text-sm text-gray-500 border-t border-gray-100 pt-4">
+          <Link href="/privacy-policy" className="text-primary hover:underline">
+            Privacy Policy
+          </Link>{" "}
+          |{" "}
+          <Link
+            href="/terms-and-conditions"
+            className="text-primary hover:underline"
+          >
+            Terms &amp; Conditions
+          </Link>
+        </p>
       </form>
     </section>
   );
