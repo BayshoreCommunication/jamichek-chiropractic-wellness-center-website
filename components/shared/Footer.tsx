@@ -185,8 +185,8 @@ export default function Footer() {
         {/* Bottom Footer */}
         <div className="border-t border-gray-200 mt-10 pt-6 flex flex-col md:flex-row items-center justify-center text-base text-gray-600">
           <p>
-            Copyright © {new Date().getFullYear()} Jachimek Chiropractic &
-            Wellness Center
+            Copyright © {new Date().getFullYear()} Jachimek Wellness Center LLC
+            DBA Jachimek Chiropractic & Wellness Center
           </p>
           {/* <p>
             All Rights Reserved |{" "}

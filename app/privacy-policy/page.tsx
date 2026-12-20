@@ -16,7 +16,9 @@ export const metadata: Metadata = {
   },
 };
 
-const BUSINESS_NAME = "Jachimek Chiropractic & Wellness Center";
+// Legal name on the A2P registration, followed by the public (DBA) name
+const BUSINESS_NAME =
+  "Jachimek Wellness Center LLC DBA Jachimek Chiropractic & Wellness Center";
 
 const page = () => {
   return (
@@ -29,15 +31,15 @@ const page = () => {
 
       <LegalContainer>
         <p className="text-sm text-gray-500">
-          Effective Date: December 15, 2026
+          Effective Date: December 20, 2026
         </p>
 
         <p>
           {BUSINESS_NAME} (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;)
           respects your privacy. This Privacy Policy explains how we collect,
           use, and protect the information you provide when you visit
-          www.jachimekchiro.com, submit a form, call us, or opt in to receive
-          text messages from us.
+          www.jachimekchiro.com, submit a form, use our website chat, call us,
+          or opt in to receive text messages from us.
         </p>
 
         <LegalSection title="Information We Collect">
@@ -45,7 +47,7 @@ const page = () => {
           <LegalList
             items={[
               "Contact details you provide, such as your name, phone number, and email address.",
-              "Information you include in messages or forms, such as the reason for your inquiry.",
+              "Information you include in messages, forms, or our website chat, such as the reason for your inquiry.",
               "Your text messaging preferences and consent status.",
               "Basic technical information, such as browser type, device type, and pages visited, collected automatically when you use our website.",
             ]}
@@ -105,7 +107,7 @@ const page = () => {
             accordance with the Health Insurance Portability and
             Accountability Act (HIPAA) and our Notice of Privacy Practices,
             which is available at our office upon request. Please do not send
-            sensitive medical details through our website contact form.
+            sensitive medical details through our website contact form or chat.
           </p>
         </LegalSection>
 

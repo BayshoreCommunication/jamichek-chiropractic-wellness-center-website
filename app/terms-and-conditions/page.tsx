@@ -16,7 +16,9 @@ export const metadata: Metadata = {
   },
 };
 
-const BUSINESS_NAME = "Jachimek Chiropractic & Wellness Center";
+// Legal name on the A2P registration, followed by the public (DBA) name
+const BUSINESS_NAME =
+  "Jachimek Wellness Center LLC DBA Jachimek Chiropractic & Wellness Center";
 
 const page = () => {
   return (
@@ -29,7 +31,7 @@ const page = () => {
 
       <LegalContainer>
         <p className="text-sm text-gray-500">
-          Effective Date: December 15, 2026
+          Effective Date: December 20, 2026
         </p>
 
         <p>

@@ -250,7 +250,8 @@ export default function ContactForm() {
             />
             <span>
               I consent to receive non-marketing text messages from Jachimek
-              Chiropractic &amp; Wellness Center about appointment reminders,
+              Wellness Center LLC DBA Jachimek Chiropractic &amp; Wellness
+              Center about appointment reminders,
               scheduling updates, and responses to my inquiries. Message
               frequency may vary. Message &amp; data rates may apply. Text HELP
               for assistance, reply STOP to opt out.
@@ -267,7 +268,8 @@ export default function ContactForm() {
             <span>
               I consent to receive marketing text messages, about special
               offers, discounts, and service updates, from Jachimek
-              Chiropractic &amp; Wellness Center at the phone number provided.
+              Wellness Center LLC DBA Jachimek Chiropractic &amp; Wellness
+              Center at the phone number provided.
               Message frequency may vary. Message &amp; data rates may apply.
               Text HELP for assistance, reply STOP to opt out.
             </span>

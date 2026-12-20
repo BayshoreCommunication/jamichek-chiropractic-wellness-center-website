@@ -3,6 +3,7 @@ import Script from "next/script";
 import "./globals.css";
 import { Providers } from "./providers";
 
+import ChatWidget from "@/components/shared/ChatWidget";
 import Footer from "@/components/shared/Footer";
 import Navbar from "@/components/shared/Navbar";
 import { Albert_Sans } from "next/font/google";
@@ -44,6 +45,7 @@ export default function RootLayout({
           <main className="">{children}</main>
           <Footer />
         </Providers>
+        <ChatWidget />
       </body> 
     </html>
   );
