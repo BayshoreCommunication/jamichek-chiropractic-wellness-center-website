@@ -27,7 +27,8 @@ export const whatSupplementsHelpWithWeightLossBlog = {
     caption:
       "Discover how weight loss supplements may support metabolism, appetite management, and wellness when combined with healthy nutrition and exercise habits.",
   },
-  body: "Supplements like protein, caffeine and green tea extract can help you lose weight. These work primarily by increasing the metabolism, increasing the fat burning (lipolysis) and decreasing the appetite. Most OTC weight loss supplements don’t work for people with type 2 diabetes and chronic weight management. The ones that do work are Semaglutide, Tirzepatide and Retatrutide. These are medically supervised prescription-grade tools.",
+  // body: "Supplements like protein, caffeine and green tea extract can help you lose weight. These work primarily by increasing the metabolism, increasing the fat burning (lipolysis) and decreasing the appetite. Most OTC weight loss supplements don’t work for people with type 2 diabetes and chronic weight management. The ones that do work are Semaglutide, Tirzepatide and Retatrutide. These are medically supervised prescription-grade tools.",
+  body: "Supplements like protein, caffeine and green tea extract can help you lose weight. These work primarily by increasing the metabolism, increasing the fat burning (lipolysis) and decreasing the appetite. Most OTC weight loss supplements don’t work for people with type 2 diabetes and chronic weight management. The ones that do work are Semaglutide and Tirzepatide. These are medically supervised prescription-grade tools.",
 };
 
 type RecentBlog = {
@@ -56,8 +57,10 @@ type Props = {
 const quickTakeaways = [
   "Some OTC remedies like caffeine or green tea give a temporary energy lift.",
   "But medical-grade treatments address deep biological and hormonal barriers to weight loss.",
-  "FDA-approved drugs like Semaglutide and Tirzepatide and the new drug Retatrutide have shown impressive clinical results (14.9% to a 28.7% body weight reduction).",
-  "Patients hitting a weight loss plateau can start with Semaglutide and advance to stronger multi-receptor agonists such as Tirzepatide or Retatrutide.",
+  // "FDA-approved drugs like Semaglutide and Tirzepatide and the new drug Retatrutide have shown impressive clinical results (14.9% to a 28.7% body weight reduction).",
+  "FDA-approved drugs like Semaglutide and Tirzepatide have shown impressive clinical results (14.9% to a 20.2% body weight reduction).",
+  // "Patients hitting a weight loss plateau can start with Semaglutide and advance to stronger multi-receptor agonists such as Tirzepatide or Retatrutide.",
+  "Patients hitting a weight loss plateau can start with Semaglutide and advance to a stronger multi-receptor agonist such as Tirzepatide.",
   "Hormone Replacement Therapy (HRT), with weight-loss medication, can help to rid the body of internal resistance created by imbalances in estrogen, testosterone, or thyroid levels.",
 ];
 
@@ -70,11 +73,14 @@ const otcList = [
 ];
 
 const medicalList = [
-  "Target GLP-1, GIP, and glucagon pathways",
+  // "Target GLP-1, GIP, and glucagon pathways",
+  "Target GLP-1 and GIP pathways",
   "Continuous, around-the-clock appetite regulation",
-  "FDA-approved (Sema, Tirzep) or supervised protocol (Retatrutide)",
+  // "FDA-approved (Sema, Tirzep) or supervised protocol (Retatrutide)",
+  "FDA-approved (Sema, Tirzep)",
   "Paired with HRT to remove hormonal barriers",
-  "Clinically proven: up to 28.7% body weight reduction",
+  // "Clinically proven: up to 28.7% body weight reduction",
+  "Clinically proven: up to 20.2% body weight reduction",
 ];
 
 const stats = [
@@ -89,37 +95,37 @@ const comparisonRows = [
     "Receptors Targeted",
     "1 (GLP-1)",
     "2 (GLP-1 + GIP)",
-    "3 (GLP-1 + GIP + Glucagon)",
+    // "3 (GLP-1 + GIP + Glucagon)",
   ],
   [
     "Avg. Weight Loss",
     "~14.9% (68 wks)",
     "~20.2% (72 wks)",
-    "~28.7% (68 wks)",
+    // "~28.7% (68 wks)",
   ],
   [
     "Best For",
     "First-time patients",
     "Moderate–high loss goals",
-    "Plateau cases, high resistance",
+    // "Plateau cases, high resistance",
   ],
   [
     "FDA Status",
     "Approved (Wegovy)",
     "Approved (Zepbound)",
-    "Phase 3 / Supervised only",
+    // "Phase 3 / Supervised only",
   ],
   [
     "Available at Jachimek?",
     "✔ Yes",
     "✔ Yes",
-    "✔ Yes",
+    // "✔ Yes",
   ],
   [
     "Pairs With HRT?",
     "Recommended",
     "Recommended",
-    "Strongly recommended",
+    // "Strongly recommended",
   ],
 ];
 
@@ -142,11 +148,11 @@ const sourceLinks = [
     href: "https://www.fairhealth.org/press-release/fair-health-releases-white-paper-on-obesity-and-glp-1-drugs",
     text: "Claims-based analysis of the rise in GLP-1 drug usage and obesity diagnosis patterns from 2019 through 2024.",
   },
-  {
-    label: "Eli Lilly / TRIUMPH-4",
-    href: "https://investor.lilly.com/news-releases/news-release-details/lillys-phase-3-trial-retatrutide-met-all-primary-and-key-secondary",
-    text: "Topline clinical data of retatrutide showing up to 28.7% body weight reduction in 68 weeks.",
-  },
+  // {
+    // label: "Eli Lilly / TRIUMPH-4",
+    // href: "https://investor.lilly.com/news-releases/news-release-details/lillys-phase-3-trial-retatrutide-met-all-primary-and-key-secondary",
+    // text: "Topline clinical data of retatrutide showing up to 28.7% body weight reduction in 68 weeks.",
+  // },
 ];
 
 const faqs = [
@@ -160,11 +166,11 @@ const faqs = [
     answer:
       "We often suggest taking HRT and GLP-1 medications together. The HRT helps with the issues that can make you gain weight. The GLP-1 medications are good for controlling how hungry you feel and how your body burns energy.",
   },
-  {
-    question: "Is Retatrutide available in Tampa yet?",
-    answer:
-      "Retatrutide is not FDA-approved for standard prescription but is available through clinical protocols at select Tampa providers. Results from a phase 3 study (December 2025) showed participants lost nearly 28.7% of their body weight within 68 weeks. When existing treatments stop producing change, this approach might need discussion.",
-  },
+  // {
+    // question: "Is Retatrutide available in Tampa yet?",
+    // answer:
+      // "Retatrutide is not FDA-approved for standard prescription but is available through clinical protocols at select Tampa providers. Results from a phase 3 study (December 2025) showed participants lost nearly 28.7% of their body weight within 68 weeks. When existing treatments stop producing change, this approach might need discussion.",
+  // },
   {
     question: "What’s the real difference between medical weight loss and buying supplements at a store?",
     answer:
@@ -307,7 +313,8 @@ export default function WhatSupplementsHelpWithWeightLoss({
 
               <div className="mt-8 space-y-7 text-[16px] leading-[1.85] text-[#202124]">
                 <p>
-                  Supplements like protein, caffeine and green tea extract can help you lose weight. These work primarily by increasing the metabolism, increasing the fat burning (lipolysis) and decreasing the appetite. Most OTC weight loss supplements don’t work for people with type 2 diabetes and chronic weight management. The ones that do work are Semaglutide, Tirzepatide and Retatrutide. These are medically supervised prescription-grade tools.
+                  {/* Supplements like protein, caffeine and green tea extract can help you lose weight. These work primarily by increasing the metabolism, increasing the fat burning (lipolysis) and decreasing the appetite. Most OTC weight loss supplements don’t work for people with type 2 diabetes and chronic weight management. The ones that do work are Semaglutide, Tirzepatide and Retatrutide. These are medically supervised prescription-grade tools. */}
+                  Supplements like protein, caffeine and green tea extract can help you lose weight. These work primarily by increasing the metabolism, increasing the fat burning (lipolysis) and decreasing the appetite. Most OTC weight loss supplements don’t work for people with type 2 diabetes and chronic weight management. The ones that do work are Semaglutide and Tirzepatide. These are medically supervised prescription-grade tools.
                 </p>
 
                 <div className="border border-[#d8dfd1] bg-[#fbfdf8] p-5">
@@ -315,7 +322,8 @@ export default function WhatSupplementsHelpWithWeightLoss({
                     Quick Summary
                   </h2>
                   <p className="mt-3">
-                    While over-the-counter supplements provide minor surface benefits like temporary energy lifts or mild hunger reduction, they fail to resolve deep biological barriers. Medically supervised options like Semaglutide, Tirzepatide, or Retatrutide target hormonal pathways to deliver substantial, long-term results.
+                    {/* While over-the-counter supplements provide minor surface benefits like temporary energy lifts or mild hunger reduction, they fail to resolve deep biological barriers. Medically supervised options like Semaglutide, Tirzepatide, or Retatrutide target hormonal pathways to deliver substantial, long-term results. */}
+                    While over-the-counter supplements provide minor surface benefits like temporary energy lifts or mild hunger reduction, they fail to resolve deep biological barriers. Medically supervised options like Semaglutide or Tirzepatide target hormonal pathways to deliver substantial, long-term results.
                   </p>
                 </div>
 
@@ -412,7 +420,8 @@ export default function WhatSupplementsHelpWithWeightLoss({
                   </Subhead>
                   <div className="mt-5 space-y-5">
                     <p>
-                      Three prescription medications are producing real, documented results in Tampa and across the country right now: Semaglutide, Tirzepatide, and Retatrutide. Each works differently. And each one fits a different stage of your weight loss journey.
+                      {/* Three prescription medications are producing real, documented results in Tampa and across the country right now: Semaglutide, Tirzepatide, and Retatrutide. Each works differently. And each one fits a different stage of your weight loss journey. */}
+                      Two prescription medications are producing real, documented results in Tampa and across the country right now: Semaglutide and Tirzepatide. Each works differently. And each one fits a different stage of your weight loss journey.
                     </p>
                     <div>
                       <h3 className="font-bold text-[#202124] text-[18px]">
@@ -476,6 +485,7 @@ export default function WhatSupplementsHelpWithWeightLoss({
                       </Link>
                     </p>
 
+                    {/* Compliance (Fortis Pay, Dec 2026): Retatrutide hidden
                     <div className="pt-4">
                       <h3 className="font-bold text-[#202124] text-[18px]">
                         Retatrutide: The Most Powerful Option We Currently Offer
@@ -501,13 +511,14 @@ export default function WhatSupplementsHelpWithWeightLoss({
                       <p className="mt-2 text-gray-700 text-sm">
                         This patient came to us after plateauing on other medications. On a Retatrutide protocol combined with HRT and personalized nutritional support at Jachimek Wellness, they lost 68 lbs in five months — and are still going.
                       </p>
-                    </div>
+                    </div> */}
                   </div>
                 </section>
 
                 <section>
                   <Subhead number="03">
-                    Semaglutide vs. Tirzepatide vs. Retatrutide: Side-by-Side Comparison
+                    {/* Semaglutide vs. Tirzepatide vs. Retatrutide: Side-by-Side Comparison */}
+                    Semaglutide vs. Tirzepatide: Side-by-Side Comparison
                   </Subhead>
                   <div className="mt-5 overflow-x-auto">
                     <table className="w-full min-w-[760px] border-collapse text-left text-sm leading-6">
@@ -516,16 +527,17 @@ export default function WhatSupplementsHelpWithWeightLoss({
                           <th className="p-3 font-bold">Factor</th>
                           <th className="p-3 font-bold">Semaglutide</th>
                           <th className="p-3 font-bold">Tirzepatide</th>
-                          <th className="p-3 font-bold">Retatrutide</th>
+                          {/* <th className="p-3 font-bold">Retatrutide</th> */}
                         </tr>
                       </thead>
                       <tbody>
-                        {comparisonRows.map(([factor, sema, tirzep, retat]) => (
+                        {/* {comparisonRows.map(([factor, sema, tirzep, retat]) => ( */}
+                        {comparisonRows.map(([factor, sema, tirzep]) => (
                           <tr key={factor} className="border-b border-gray-200">
                             <td className="p-3 font-semibold">{factor}</td>
                             <td className="p-3">{sema}</td>
                             <td className="p-3">{tirzep}</td>
-                            <td className="p-3">{retat}</td>
+                            {/* <td className="p-3">{retat}</td> */}
                           </tr>
                         ))}
                       </tbody>
@@ -535,11 +547,12 @@ export default function WhatSupplementsHelpWithWeightLoss({
                     Published findings come from FDA approvals database. External references:{" "}
                     <ExternalSource href="https://www.nejm.org/doi/full/10.1056/NEJMoa2414777">
                       New England Journal of Medicine
-                    </ExternalSource>{" "}
+                    </ExternalSource>
+                    {/* {" "}
                     and{" "}
                     <ExternalSource href="https://investor.lilly.com/news-releases/news-release-details/lillys-phase-3-trial-retatrutide-met-all-primary-and-key-secondary">
                       Eli Lilly TRIUMPH-4 Announcement
-                    </ExternalSource>
+                    </ExternalSource> */}
                     .
                   </p>
                 </section>
